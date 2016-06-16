@@ -1,3 +1,7 @@
+# Introduction
+
+This guide assumes that you already have some level of experience with the standard Qualcomm program layout. At the moment, this library mostly exists to remove some of the annoyances that are common when dealing with Qualcomm's OpMode structure.
+
 # Installation
 
 1. Download the .aar file from the [latest release](https://github.com/addonovan/ftc-ext/releases)

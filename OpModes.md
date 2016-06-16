@@ -1,5 +1,3 @@
-This guide assumes that you already have some level of experience with the standard Qualcomm program layout. At the moment, this library mostly exists to remove some of the annoyances that are common when dealing with Qualcomm's OpMode structure.
-
 # Setting up an OpMode
 
 A major difference between the standard way and this library is that the ftcext OpModes are completely separate from Qualcomm's. What does this mean? Well, for starters, this means that instead of extending `com.qualcomm.robotcore.eventloop.opmode.OpMode` or `com.qualcomm.robotcore.eventloop.opmode.LinearOpMode`, you must extend either `com.addonovan.ftcext.control.OpMode` or `com.addonovan.ftcext.control.LinearOpMode`. These classes perform the exact same way that their Qualcomm counterparts do, in that OpMode is loop and update-based, while LinearOpMode runs sequentially.

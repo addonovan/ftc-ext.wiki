@@ -8,7 +8,7 @@ This guide assumes that you already have some level of experience with the stand
 2. Place it in your `FtcRobotController/libs` directory (there should be other aar files here)
 3. Add the following line to your `build.gradle (Module: FtcRobotController)` beneath the similar looking lines:  
     - `compile(name: '<ftcext aar file name>', ext: 'aar')`
-    - Note: do not write the `.aaar` on the in the `name` value. 
+    - Note: do not write the `.aar` on the in the `name` value. 
 
 Open up `com.qualcomm.ftcrobotcontroller.FtcRobotControllerActivity` and find the line in `requestRobotSetup()` that says:
 ```java

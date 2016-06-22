@@ -1,4 +1,7 @@
 - [Intro & Installation](Home)
 - [OpModes](OpModes)
-   - [OpMode](OpMode)
-   - [LinearOpMode](LinearOpMode)
+    - [Hardware Initialization](Hardware)
+    - [Profiles & Configuration](Config)
+    - Types
+        - [OpMode](OpMode)
+        - [LinearOpMode](LinearOpMode)

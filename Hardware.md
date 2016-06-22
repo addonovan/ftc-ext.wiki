@@ -1,6 +1,3 @@
-
-# Hardware Initialization
-
 At least for me, the life cycle for the Qualcomm OpModes were a little odd. First, your OpMode is created, then you must wait until `init()` is called to even access `hardwareMap` because it is `null` before then, forcing all of your hardware objects to have separate declaration and instantiation. This reads rather poorly and also opens the OpMode up to `NullPointerException`s if you forgot to assign the variable during the `init` *or* if the hardware configuration was done incorrectly.
 
 The life cycle for ftcext's OpModes is much simpler. The moment that your OpMode is created, you already have access to `hardwareMap` via `getHardwareMap()` (or simply `hardwareMap` in Kotlin), along with the telemetry and gamepads (accessible via `getTelemetry()`, `getGamepad1()`, and `getGamepad2()` respectively, or `telemetry`, `gamepad1`, and `gamepad2` in Kotlin). This means you can immediately assign values to your hardware devices (motors, sensors, etc.) the moment that they are declared.

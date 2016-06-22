@@ -31,7 +31,7 @@ Watch the phone icon with the robot in the top-left corner, the "button" on the 
 ![Flashing robot icon](http://i.imgur.com/2RFZwpV.gif)  
 Once you're in the configuration settings, simply select the OpMode you wish the configure, then that OpMode's profile (or create a new one, also possible), and configure to your heart's desire. To set the active profile (which is the profile that is used by the OpMode when running), simply press the button labeled to do so.
 
-In order to tell what configuration an OpMode is running with, the profile is appended to the OpMode's name when the OpMode is selected, so the robot controller will say "OpMode: <OpModeName> [<Profile Name>]".
+In order to tell what configuration an OpMode is running with, the profile is appended to the OpMode's name when the OpMode is selected, so the robot controller will say "OpMode: {OpModeName} [{Profile Name}]".
 
 
 

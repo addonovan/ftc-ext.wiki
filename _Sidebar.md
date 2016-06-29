@@ -1,7 +1,11 @@
-- [Intro & Installation](Home)
-- [OpModes](OpModes)
-    - [Hardware](Hardware)
-    - [Profiles & Configuration](Profiles & Configuration)
-    - Types
-        - [OpMode](OpMode)
-        - [LinearOpMode](LinearOpMode)
+1. [Intro & Installation](Home)
+2. [OpModes](OpModes)
+   1. [Lifecycle](Lifecycle)
+   2. [Profiles & Configuration](Profiles & Configuration)
+   3. Types
+      1. [OpMode](OpMode)
+      2. [LinearOpMode](LinearOpMode)
+3. [Hardware](Hardware)
+   1. [Hardware](Hardware)
+      1. [Advanced Hardware](Advanced Hardware)
+      2. [Hardware Extensions](Hardware Extension)

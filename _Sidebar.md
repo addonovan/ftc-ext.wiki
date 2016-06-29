@@ -7,6 +7,6 @@
       2. [LinearOpMode](LinearOpMode)
 3. Hardware
    1. [Access](Hardware Access)
-   2. Hardware Extension Framework
+   2. Extension Framework
       1. [Advanced Hardware](Advanced Hardware)
       2. [Custom Hardware Extensions](Custom Hardware Extensions)

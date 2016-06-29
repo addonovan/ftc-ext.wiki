@@ -7,7 +7,7 @@ In order to get hardware devices, like motors and servos, there are some simple 
 `DcMotorController`s are accessed via the `motorController( String )` function, `DcMotor`s by the `motor( String )` function, `IrSeekerSensor`s by `irSensor( String )`, `AnalogInput`s by `analogIn( String )`, and `AnalogOutput`s by `analogOut( String )`. The most notable part is the lack of the "dc" prefix in the `motor` function and the complete omission of `Seeker` from the `irSensor` function.
 
 
-Here are some examples:
+Here are some examples:  
 **Java**
 ```java
 private final DcMotor motor_left = motor( "left_motor" );

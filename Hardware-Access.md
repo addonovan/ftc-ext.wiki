@@ -27,3 +27,5 @@ Also available for Kotlin users in the inline-function `getDevice< T : HardwareM
 private val motor_left = getDevice< DcMotor >( "left_motor" );
 private val motor_left: DcMotor = getDevice( "left_motor" );
 ```
+
+Using this method ends up being more versatile as you head into [advanced hardware types](Advanced Hardware).

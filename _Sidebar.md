@@ -13,4 +13,4 @@
 4. Utils
    1. [Intervals](Intervals)
    2. [Motor Assembly](Motor Assembly)
-5. [Tasks](Tasks)
+5. [Task Management](Task Management)

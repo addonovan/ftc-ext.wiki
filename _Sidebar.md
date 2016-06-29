@@ -10,3 +10,7 @@
    2. Extension Framework
       1. [Advanced Hardware](Advanced Hardware)
       2. [Custom Hardware Extensions](Custom Hardware Extensions)
+4. Utils
+   1. [Intervals](Intervals)
+   2. [Motor Assembly](Motor Assembly)
+5. [Tasks](Tasks)

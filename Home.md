@@ -4,6 +4,12 @@ This guide assumes that you already have some level of experience with the stand
 
 # Installation
 
+### By git
+
+TODO because aar doesn't work
+
+### By aar
+
 1. Download the .aar file from the [latest release](https://github.com/addonovan/ftc-ext/releases)
 2. Place it in your `FtcRobotController/libs` directory (there should be other aar files here)
 3. Add the following line to your `build.gradle (Module: FtcRobotController)` beneath the similar looking lines:  

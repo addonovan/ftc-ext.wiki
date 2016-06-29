@@ -6,7 +6,7 @@ This guide assumes that you already have some level of experience with the stand
 
 ### New project
 
-Just fork this repository and edit the `FtcRobotController` module to include your source files and stuff. Whenever `FtcTechNH/ftc_app` updates, I'll update this repository for support as quickly as possible.
+Just fork this repository and edit the `FtcRobotController` module to include your source files and stuff. Whenever `FtcTechNH/ftc_app` updates, I'll update this repository for support as quickly as possible. And a simple `git pull` will update everything with minimal conflicts (if any).
 
 ### Pre-existing Project
 
